@@ -1,5 +1,3 @@
-# KubeJS 集成指南
-
 ## 概述
 
 Made-In-Abyss Mod 提供了与 KubeJS 的深度集成功能，允许玩家通过 JavaScript 脚本自定义技能系统。本指南将详细介绍如何使用 KubeJS 创建和管理自定义技能。
