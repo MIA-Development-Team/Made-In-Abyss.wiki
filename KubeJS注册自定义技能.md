@@ -40,9 +40,9 @@ StartupEvents.registry('item', event => {
 ```javascript
 StartupEvents.registry('item', event => {
     event.create('custom_skill', 'skill')
-        .comboInt(0, 3, 1, 1, 1)        // 上、右、下、下、下
-        .grade('A')                  // A级等级
-        .cooldown(500)               // 500 ticks冷却
+        .comboInt(0, 3, 1, 1, 1)         // ↑→↓↓↓
+        .grade('A')                      // A等级
+        .cooldown(500)                   // 500 ticks （25秒）
         .displayName('Custom Skill')
         .tooltip('这是一个自定义技能');
 });
