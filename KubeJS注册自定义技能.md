@@ -66,7 +66,7 @@ StartupEvents.registry('item', event => {
 });
 ```
 
-示例 3: combo的number用法 `和comboInt类似`
+示例 4: combo的number用法 `和comboInt类似`
 ```javascript
 StartupEvents.registry('item', event => {
     event.create('mia:ultimate_skill', 'skill')
