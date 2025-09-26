@@ -76,3 +76,16 @@ StartupEvents.registry('item', event => {
         .displayName('Ultimate Skill')
 });
 ```
+
+## 添加Tag
+想让技能可以塞入饰品槽，必须给每个技能都添加Tag！
+
+在您的 KubeJS 实例中，需服务端类的脚本文件放置在以下目录：`kubejs/server_scripts/`
+```javascript
+ServerEvents.tags('item', event => {
+  event.add('curios:artifact', 'mia:default_skill')
+  event.add('curios:artifact', 'mia:custom_skill')
+  event.add('curios:artifact', 'mia:advanced_skill')
+  event.add('curios:artifact', 'mia:ultimate_skill')
+})
+```
