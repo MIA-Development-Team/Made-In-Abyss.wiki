@@ -4,7 +4,6 @@ Made-In-Abyss Mod 提供了与 KubeJS 的深度集成功能，允许玩家通过
 
 # 指南
 
-### 文件格式
 使用 `.js` 扩展名的 JavaScript 文件。
 
 在您的 KubeJS 实例中，将注册类的脚本文件放置在以下目录：`kubejs/startup_scripts/`
