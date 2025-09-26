@@ -17,8 +17,7 @@ Made-In-Abyss Mod 提供了与 KubeJS 的深度集成功能，允许玩家通过
 StartupEvents.registry('item', event => {
     // 在此处注册所有自定义技能
     event.create('your_mod_id:skill_id', 'skill')
-        // 在此处链式调用配置方法
-        .displayName('技能名称'); // 设置显示名称
+        .displayName('技能名称');
         // 默认组合键: ↓←→
         // 默认等级: D
         // 默认冷却: 300 ticks（15秒）
